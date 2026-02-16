@@ -1,0 +1,11 @@
+# rbxmk binary - download separately
+rbxmk.exe
+
+# user files
+input/*.rbxl
+output/
+
+# temp files
+_temp_extract.lua
+__pycache__/
+*.pyc
